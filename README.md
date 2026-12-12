@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/balaji8073/DSA-PROGRESS/tree/master/0016-3sum-closest) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/balaji8073/DSA-PROGRESS/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3701-compute-alternating-sum](https://github.com/balaji8073/DSA-PROGRESS/tree/master/3701-compute-alternating-sum) |
 ## Simulation
@@ -32,5 +33,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/balaji8073/DSA-PROGRESS/tree/master/0016-3sum-closest) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/balaji8073/DSA-PROGRESS/tree/master/2567-minimum-score-by-changing-two-elements) |
+## Two Pointers
+|  |
+| ------- |
+| [0016-3sum-closest](https://github.com/balaji8073/DSA-PROGRESS/tree/master/0016-3sum-closest) |
 <!---LeetCode Topics End-->
